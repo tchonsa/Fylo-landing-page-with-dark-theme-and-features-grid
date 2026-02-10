@@ -1,0 +1,359 @@
+@font-face {
+  font-display: swap; 
+  font-family: 'Raleway';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/raleway-v37-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+@font-face {
+  font-display: swap;   
+  font-family: 'Raleway';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/raleway-v37-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+@font-face {
+  font-display: swap; 
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/open-sans-v44-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+@font-face {
+  font-display: swap; 
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/open-sans-v44-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans';
+    font-family: 'Raleway';
+    padding: 0;
+    background-color: hsl(217, 28%, 15%);
+}
+
+header {
+    background-color: hsl(217, 28%, 15%);
+    display: flex;
+    justify-content: space-between;
+    padding: 4rem 5%;
+}
+
+header a {
+    text-decoration: none;
+    color: white;
+    margin-right: 3rem;
+}
+
+header a:hover {
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+header img {
+    width: 10rem;
+}
+
+.hero {
+    width: 100%;
+    background-image: url("images/bg-curvy-desktop.svg");
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-color: hsl(217, 28%, 15%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+}
+
+.hero h2, .hero p {
+    text-align: center;
+    margin: 0.5rem 26rem;
+}
+
+h2 {
+    font-family: 'Raleway';
+    line-height: 3rem;
+    font-size: 2rem;
+}
+
+p {
+    font-family: 'Open Sans';
+    line-height: 1.5rem;
+    font-size: 14px;
+}
+
+.hero button {
+    border-radius: 2rem;
+    padding: 1rem 6rem;
+    background-color: hsl(198, 60%, 50%);
+    border: none;
+    color: white;
+    margin-top: 1rem;
+    margin-bottom: 15rem;
+    transition: background-color 0.3s ease;
+}
+
+.hero button:hover {
+    background-color: hsl(198, 46%, 64%);
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: hsl(218, 28%, 13%);
+}
+
+.features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    margin: 0 16rem;
+    gap: 5rem 8rem;
+    color: white;
+}
+
+.feature {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+}
+
+.productivity {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+    margin: 6rem;
+    color: white;
+}
+
+.productivity-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.instruction-page {
+    width: fit-content;
+    border-bottom: 1px solid hsl(176, 68%, 64%);
+    display: flex;
+    align-items: center;
+    color: hsl(176, 68%, 64%);
+    gap: 0.5rem;
+}
+
+.instruction-page a {
+    text-decoration: none;
+    color: hsl(176, 68%, 64%);
+}
+
+.instruction-page a:hover {
+    color: white;
+}
+
+.cta-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: hsl(176, 68%, 64%);
+    text-decoration: none;
+    border-bottom: 1px solid currentColor;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.cta-link:hover {
+    color: white;
+}
+
+.quotes {
+    position: relative;
+    top: 2.5rem;
+    left: -36rem;
+}
+
+.reviews {
+    color: white;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 3rem;
+    margin: 2rem 5rem;
+    position: relative;
+    z-index: 100;
+}
+
+.comment {
+    background-color: hsl(217, 28%, 15%);
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    box-shadow: 10px 5px 5px 2px hsl(219, 30%, 18%);
+}
+
+.user {
+    display: flex;
+    gap: 0.5rem;
+    align-items:center;
+}
+
+.user img {
+    border-radius: 50%;
+    width: 2rem;
+    height: 2rem;
+}
+
+.name {
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 4px;
+}
+
+.profession {
+    font-size: 10px;
+}
+
+.access {
+    background-color: hsl(217, 28%, 15%);
+    width: 50rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-shadow: 10px 5px 15px 0 rgba(0, 0, 0, 0.3);
+    padding: 2rem 5rem;
+    border-radius: 5px;
+    top: 7rem;
+    position: relative;
+    z-index: 50;
+    color: white;
+}
+
+.access-form {
+    display: flex;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.access-form button {
+    background-color: hsl(198, 60%, 50%);
+    color: white;
+    padding: 0.7rem 1rem;
+    border: none;
+    border-radius: 4rem;
+    min-width: 11rem;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.access-form button:hover {
+    cursor: pointer;
+    background-color: hsl(198, 46%, 64%);
+}
+
+input {
+    padding: 0.7rem 10rem;
+    border-radius: 4rem;
+    border: none;
+}
+
+footer {
+    background-color: hsl(216, 53%, 9%);
+    padding-top: 10rem;
+    padding: 10rem 5rem;
+}
+
+.footer-content {
+    display: flex;
+    gap: 3rem;
+}
+
+.footer-content .social-media {
+    display: flex;
+    gap: 1rem;
+}
+
+.icon {
+    border:1px solid white;
+    padding: 3px;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    display: inline-flex;
+    color: white;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.icon:hover {
+    color: hsl(176, 68%, 64%);
+    border-color: hsl(176, 68%, 64%);
+}
+
+.icon path {
+    fill: currentColor;
+}
+
+
+footer a {
+    text-decoration: none;
+    color: white;
+    font-family: 'Open Sans';
+    line-height: 1.5rem;
+    font-size: 14px;
+}
+
+footer img {
+    margin: 0 2rem;
+    width: 1rem;
+    height: 1rem;
+}
+
+.footer-content {
+    margin-top: 2rem;
+}
+
+.footer-side-content {
+    display: flex;
+}
+
+.footer-side-content2 {
+    display: flex;
+    flex-direction: column;
+    color: white;
+    gap: 1rem;
+}
+
+.Fylo-info {
+    display: flex;
+}
+
+.Fylo {
+    width: 7rem;
+    height: 2rem;
+}
+
+ul {
+    list-style-type: none;
+    width: 13rem;
+}
+
+a:hover {
+    font-weight: bold;
+}
